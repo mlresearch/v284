@@ -8,11 +8,11 @@ abstract: ULLER (Unified Language for LEarning and Reasoning) provides a single 
   three pairwise independent semantics—classical, fuzzy, and probabilistic—each accompanied
   by dedicated semantic rules. We show that these seemingly disparate semantics are
   all instances of one categorical framework based on monads, the very construct that
-  models side effects in func- tional programming. This enables the modular addition
+  models side effects in functional programming. This enables the modular addition
   of new semantics and systematic translations between them. As example, we outline
-  the addition of generalized quantifi- cation in Logic Tensor Networks (LTN) to arbitrary
+  the addition of generalized quantification in Logic Tensor Networks (LTN) to arbitrary
   (also infinite) domains by extending the Giry monad to probability spaces. In particular,
-  our approach allows a modular imple- mentation of ULLER in Python and Haskell, of
+  our approach allows a modular implementation of ULLER in Python and Haskell, of
   which we have published initial versions on GitHub.
 layout: inproceedings
 series: Proceedings of Machine Learning Research
